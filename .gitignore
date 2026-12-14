@@ -1,0 +1,10 @@
+# Derlenmis Java dosyalari
+*.class
+bin/
+out/
+
+# VS Code ve IDE dosyalari
+.vscode/
+.settings/
+.classpath
+.project
